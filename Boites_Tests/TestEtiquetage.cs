@@ -4,7 +4,7 @@ namespace Boites_Tests;
 public class TestEtiquetage
 {
 	[TestMethod]
-	public void CréerBoiteSansMatiere()
+	public void CrÃ©erBoiteSansMatiere()
 	{
 		Boite b = new Boite(2, 3, 4);
 
@@ -13,7 +13,7 @@ public class TestEtiquetage
 	}
 	
 	[TestMethod]
-	public void CréerBoiteAvecMatiere()
+	public void CrÃ©erBoiteAvecMatiere()
 	{
 		Matieres mat = Matieres.Bois;
 		Boite b = new Boite(3, 4, 5, mat);

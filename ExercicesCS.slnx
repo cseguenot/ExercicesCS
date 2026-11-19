@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="QuizzCapitales/QuizzCapitales.csproj" />
+  <Project Path="RelevésMétéo/RelevésMétéo.csproj" />
+  <Project Path="CalendrierPerpetuel/CalendrierPerpetuel.csproj" />
+  <Project Path="Concours/Concours.csproj" />
+  <Project Path="Boites/Boites.csproj" />
+  <Project Path="ModelesDocs/ModelesDocs.csproj" />
+  <Project Path="Debogage/Debogage.csproj" />
+  <Project Path="Boites_Tests/Boites_Tests.csproj" />
+  <Project Path="DistributeurBoissons/DistributeurBoissons.csproj" />
+  <Project Path="DistributeurBoissons_Tests/DistributeurBoissons_Tests.csproj" />
+  <Project Path="Facturation/Facturation.csproj" />
+  <Project Path="Services/Services.csproj" />
+  <Project Path="RelevésMétéo2/RelevésMétéo2.csproj" />
+  <Project Path="ComparateurListes/ComparateurListes.csproj" />
+  <Project Path="Bibliotheque/Bibliotheque.csproj" />
+  <Project Path="MenusActions/MenusActions.csproj" />
+  <Project Path="GestionStock/GestionStock.csproj" />
+  <Project Path="TelechargeurImages/TelechargeurImages.csproj" />
+  <Project Path="ClassesEtendues/ClassesEtendues.csproj" />
+  <Project Path="SaisieAutomatisée/SaisieAutomatisée.csproj" />
+  <Project Path="ClassificationPériodique/ClassificationPériodique.csproj" />
+</Solution>
