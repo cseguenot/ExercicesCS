@@ -3,7 +3,7 @@
 [TestClass]
 public class TestTransfertArticles
 {
-	[DataTestMethod]
+	[TestMethod]
 	[DataRow(10, 14, 2, DisplayName = "2 articles transférés")]
 	[DataRow(20, 10, 1, DisplayName = "1 seul article transféré")]
 	[DataRow(25, 30, 0, DisplayName = "aucun article transféré")]
